@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/logo.png" alt="Logo Zgłoś Scammera" width="112">
+  <img src="assets/logo-white.png" alt="Logo Zgłoś Scammera" width="112">
 </p>
 
 <h1 align="center">Zgłoś Scammera</h1>
